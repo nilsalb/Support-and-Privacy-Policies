@@ -10,19 +10,27 @@ Email [nilssupport@gmail.com](mailto:nilssupport@gmail.com) for help. Please inc
 
 ## Getting started
 
-Tap Start playing on the welcome screen. Drag a knob up or down to change its value. Play several keys at once for chords, or slide across them. Touch lower on a key for a louder note. Turn PRESETS to select sounds.
+Drag a knob up or down to change its value. Play several keys at once for chords, or slide across them. Touch lower on a key for a louder note. Turn PRESETS to select sounds.
 
 The app adapts between portrait and landscape, including the iPhone Duo's folded and open displays.
 
 ## Free trial and purchase
 
-You can make three patch saves for free. Each successful press of SAVE counts as one save. Playing, importing and automatic settings backups do not count. After the third save, playing, editing and importing require a one-time $9.99 USD unlock. Local prices may vary. Your patches are kept. No subscription and no automatic charge.
+You can play free for 10 minutes or make three patch saves, whichever comes first. Each successful press of SAVE counts as one save. Importing and automatic settings backups do not count. After the trial, playing, editing and importing require a one-time $9.99 USD unlock. Local prices may vary. Your patches are kept. No subscription and no automatic charge.
 
-Use the open-lock toolbar button to unlock or restore a purchase with the Apple Account used to buy it. A pending purchase unlocks after Apple approves it. If the App Store is unavailable, check your internet connection and try again.
+Use the Unlock button to unlock or restore a purchase with the Apple Account used to buy it. A pending purchase unlocks after Apple approves it. If the App Store is unavailable, check your internet connection and try again.
 
 ## Importing sounds
 
-Tap the import icon and choose a Synth1 `.sy1` patch or compatible `.syx` file from Files. Imported patches use the firmware's user slots. Turn PRESETS past the built-in sounds to find them. Unsupported files and files larger than 8 MB are rejected.
+Tap Import and choose a Synth1 `.sy1` patch or compatible `.syx` file from Files. Imported patches use the firmware's user slots. Turn PRESETS past the built-in sounds to find them. Unsupported files and files larger than 8 MB are rejected.
+
+## Shared firmwares
+
+FM-1 can also run open-source FM-1 firmware that people share as `.rfm1` files, such as ChoralRoot. Tap Import and choose the file, or open it in FM-1 from Files, AirDrop or Safari. Switch firmware from the menu under the firmware name, which also has Remove for firmware you added. About shows each firmware's version, authors, license and source. Shared firmware runs inside the app with no network or file access. Most published firmwares work; a few that need hardware or features FM-1 lacks may not.
+
+## Audio Unit plug-in
+
+After the one-time unlock, FM-1 is an Audio Unit instrument in GarageBand, Logic Pro, AUM and other hosts. The plug-in plays SY1 and saves its sounds in the host's project.
 
 ## The firmware buttons
 
@@ -32,7 +40,7 @@ HOME, EDIT, SEL, ENV, LFO, FX and GLO open the firmware's pages. Press a page ag
 
 Check your device volume, audio output route and MASTER knob. Tap PLAY/STOP to clear held notes, then choose a different preset. If the free trial has ended, unlock or restore your purchase. Reopen the app after an audio interruption if needed.
 
-The waveform toolbar button opens a sound diagnostic. It temporarily silences normal output while checking every sound. Unsaved edits and your editor page are restored when it finishes.
+About, in the menu under the firmware name, has a sound diagnostic. It temporarily silences normal output while checking every sound. Unsaved edits and your editor page are restored when it finishes.
 
 ## Your files and open-source licenses
 
