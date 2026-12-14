@@ -16,7 +16,7 @@ The app adapts between portrait and landscape, including the iPhone Duo's folded
 
 ## Free trial and purchase
 
-You can play free for 10 minutes or make three patch saves, whichever comes first. Each successful press of SAVE counts as one save. Importing and automatic settings backups do not count. After the trial, playing, editing and importing require a one-time $9.99 USD unlock. Local prices may vary. Your patches are kept. No subscription and no automatic charge.
+Everything is available during the free trial, including shared firmwares and the Audio Unit plug-in. You can play free for 10 minutes or make three patch saves, whichever comes first. Each successful press of SAVE counts as one save. Importing and automatic settings backups do not count. After the trial, playing, editing and importing require a one-time $9.99 USD unlock. Local prices may vary. Your patches are kept. No subscription and no automatic charge.
 
 Use the Unlock button to unlock or restore a purchase with the Apple Account used to buy it. A pending purchase unlocks after Apple approves it. If the App Store is unavailable, check your internet connection and try again.
 
@@ -30,7 +30,7 @@ FM-1 can also run open-source FM-1 firmware that people share as `.rfm1` files, 
 
 ## Audio Unit plug-in
 
-After the one-time unlock, FM-1 is an Audio Unit instrument in GarageBand, Logic Pro, AUM and other hosts. The plug-in plays SY1 and saves its sounds in the host's project.
+FM-1 is an Audio Unit instrument in GarageBand, Logic Pro, AUM and other hosts. The plug-in plays SY1 and saves its sounds in the host's project. It plays during the free trial, and time played in a host counts towards the same 10 minutes. After the trial it needs the one-time unlock.
 
 ## The firmware buttons
 
