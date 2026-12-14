@@ -1,6 +1,6 @@
-# OMG-108 Chord Harp: Support
+# OMG-108: Multichord Support
 
-OMG-108 (Multichord) is a pocket chord harp for iPhone, iPad and iPhone Duo by Headwind Lab. It is also an Audio Unit instrument.
+OMG-108: Multichord is a pocket chord harp for iPhone, iPad and iPhone Duo by Headwind Lab. It is also an Audio Unit instrument.
 
 ## Contact
 

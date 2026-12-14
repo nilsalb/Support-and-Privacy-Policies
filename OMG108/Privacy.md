@@ -1,8 +1,8 @@
-# OMG-108 Privacy Policy
+# OMG-108: Multichord Privacy Policy
 Effective December 13, 2026  
 Developer: Nils Albertsen
 
-OMG-108 (Multichord) does not collect or transmit personal data to the developer. There are no accounts, analytics, ads or developer-operated servers.
+OMG-108: Multichord does not collect or transmit personal data to the developer. There are no accounts, analytics, ads or developer-operated servers.
 
 Your panel settings are stored on your device in the app's preferences. The free-trial playing time and whether you have bought the app are stored in the device Keychain, shared only with the app's own Audio Unit plug-in. The Keychain items may remain after you reinstall the app, so reinstalling does not start a new trial. They are never sent to the developer.
 
